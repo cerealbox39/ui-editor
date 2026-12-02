@@ -27,7 +27,7 @@ nav a.active { background: #E3E5F4; color: var(--accent); font-weight: 500; }
 
 main { flex: 1; min-width: 0; padding: 28px 32px 90px; display: flex; flex-direction: column; gap: 0; max-width: 1240px; }
 .topbar { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; padding-bottom: 22px; }
-.topbar h1 { font-size: 21px; }
+.topbar h1 { font-size: 21px; width: fit-content; margin-inline: -8px; padding-inline: 8px; border-radius: 10px; background: var(--accent-soft); }
 .topbar p { margin: 2px 0 0; font-size: 13px; }
 .topbar-actions { display: flex; gap: 8px; }
 
